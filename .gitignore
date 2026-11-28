@@ -1,0 +1,11 @@
+vendor/*/
+!vendor/.gitkeep
+references/*
+!references/.gitkeep
+node_modules/
+__pycache__/
+*.mp4
+*.mov
+*.mp3
+*.wav
+.env
